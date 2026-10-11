@@ -1,16 +1,25 @@
-## Hi, I am Pietro 👋
+<div align="center">
+  <img src="assets/jarvis-panel.svg" alt="Painel animado em estilo de assistente futurista: Pietro, sistema online" width="100%" />
+</div>
 
-<!--
-**pietrotoledo/pietrotoledo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Olá, eu sou o Pietro 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">Desenvolvedor em início de carreira, no Brasil. Gosto de transformar ideias em interfaces e ferramentas úteis, aprendendo um projeto de cada vez.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias que estou explorando
+
+`JavaScript` · `TypeScript` · `HTML` · `CSS` · `Python`
+
+Gosto de experimentar no front-end e de usar Python para automatizar tarefas e entender melhor os dados.
+
+## Ideias para os próximos repositórios
+
+| Projeto | O que construir | Tecnologias possíveis |
+| --- | --- | --- |
+| **Terminal de portfólio** | Uma página em que comandos como `sobre`, `projetos` e `contato` revelam o portfólio. | HTML, CSS, TypeScript |
+| **Painel de missões** | Um gerenciador de tarefas com visual de painel de bordo, filtros e progresso salvo no navegador. | TypeScript, HTML, CSS |
+| **Organizador de arquivos** | Um script que separa arquivos por tipo, mostra uma prévia das mudanças e só então organiza as pastas. | Python |
+
+<div align="center">
+  <sub>⚡ Curiosidade ligada. Sempre construindo a próxima versão.</sub>
+</div>
